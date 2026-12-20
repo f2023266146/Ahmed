@@ -1,7 +1,7 @@
 /* SmogCast CCP-1, Phase 1: OpenMP version (row slabs, one barrier per step).
  * Build : gcc -O3 -march=native -ffp-contract=off -fopenmp -o smog_omp smog_omp.c -lm
  * Run   : OMP_NUM_THREADS=8 ./smog_omp S|M|L [reps] [outprefix] [perturb]
- * Check : python3 compare_outputs.py out_serial out_omp   (field bitwise, stats within 1e-9)
+ 
  * Data  : self-made deterministic synthetic generator (instructor generator not
  *         yet supplied); replace gen_* functions when it is.
  */
