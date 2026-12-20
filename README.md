@@ -34,4 +34,4 @@ Uses a self-made deterministic synthetic generator included in the source code. 
 ## Honest Reporting & Notes
 - Tier XL was not run in serial; characterized analytically in the Phase 1 report.
 - Platform speedup numbers in Phase 1 are predictions/placeholders to be verified in Phase 2.
-- AI assistant disclosure: [Write what you used AI for, or write "None."]
+- AI assistant disclosure: ["None"]
